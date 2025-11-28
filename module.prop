@@ -1,6 +1,6 @@
 id=momo-improved
 name=MoMo Improved
-version=v1.3-momo
-versionCode=13 
+version=v1.4-momo
+versionCode=14 
 author=cuynu
-description=Improving MoMo app performance by deleting unused libraries and bypasses standard root detection. Open source.
+description=Improving MoMo app performance by deleting unused libraries. Open source.
