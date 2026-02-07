@@ -1,3 +1,9 @@
+# News 
+
+- I'm going to cancel my MoMo e-wallet soon, so this repository will be archived. No maintain or updates anymore.
+- It's completely unacceptable for app that forcing AI (both Generative & Automation) with no opt-out option to users.
+- Atleast MB did not force users to use them.
+
 ## MoMo Improved
 
 A module that remove useless libraries to improve MoMo app performance, made by Cuynu. (ofc no AI)
